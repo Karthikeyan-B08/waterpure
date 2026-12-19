@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+.expo/
+.gradle/
+*.keystore
+*.jks
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json

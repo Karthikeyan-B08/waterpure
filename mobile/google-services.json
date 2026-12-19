@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460738597883",
+    "project_id": "waterpurifier-2",
+    "storage_bucket": "waterpurifier-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460738597883:android:d2af91ba3ae1c7a835315e",
+        "android_client_info": {
+          "package_name": "com.pureflow.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnwOI6Z_sQGw2JjP8ANShJnj7LS8aUys8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

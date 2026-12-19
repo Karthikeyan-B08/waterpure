@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "PureFlow",
+    "slug": "pureflow",
+    "android": {
+      "package": "com.pureflow.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "acbf5579-53c1-442c-a65a-9e5b0589dbde"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+:root {
+  --bg: #f2f8fa; --card: #ffffff; --ink: #0b2a3c; --soft: #5b7384;
+  --primary: #0e8fa6; --cta: #ff7a2f; --copper: #b87333; --border: #dce9ee;
+  --ok: #1e9e6a; --bad: #d64545;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #071a24; --card: #0f2a38; --ink: #eaf6fa; --soft: #8faaba; --primary: #3cc4db; --border: #1b3c4d; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+.muted { color: var(--soft); font-size: 13px; }
+.layout { display: flex; min-height: 100vh; }
+aside { width: 210px; background: var(--card); border-right: 1px solid var(--border); padding: 20px 14px; display: flex; flex-direction: column; gap: 6px; }
+aside h1 { margin: 0; font-size: 22px; }
+.nav { text-align: left; padding: 10px 12px; border: 0; border-radius: 10px; background: transparent; color: var(--ink); font-size: 15px; cursor: pointer; }
+.nav.active { background: var(--primary); color: #fff; }
+.logout { margin-top: auto; color: var(--bad); }
+main { flex: 1; padding: 24px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--border); vertical-align: top; font-size: 14px; }
+th { color: var(--soft); font-weight: 600; }
+.live { color: var(--ok); font-size: 13px; margin-left: 8px; }
+.tag { padding: 3px 10px; border-radius: 12px; background: var(--border); font-size: 12px; font-weight: 600; }
+.tag.copper { background: var(--copper); color: #fff; }
+.tag.approved { background: var(--ok); color: #fff; }
+.tag.rejected { background: var(--bad); color: #fff; }
+.tag.pending { background: var(--cta); color: #fff; }
+.btn { padding: 8px 14px; border: 0; border-radius: 8px; color: #fff; font-weight: 600; cursor: pointer; }
+.btn.ok { background: var(--ok); } .btn.bad { background: var(--bad); } .btn.cta { background: var(--cta); width: 100%; padding: 12px; }
+select { padding: 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--ink); }
+.login { min-height: 100vh; display: grid; place-items: center; }
+.login-box { background: var(--card); padding: 32px; border-radius: 16px; width: 340px; display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--border); }
+.login-box h1 { margin: 0; }
+.login-box input { padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: var(--ink); }
+.error { color: var(--bad); margin: 0; }
